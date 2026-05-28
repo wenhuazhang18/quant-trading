@@ -1,0 +1,14 @@
+# Project specific
+config/config.local.yaml
+data/historical/
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Env
+.env
+*.env
